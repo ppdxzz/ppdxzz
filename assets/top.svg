@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="854" height="190" viewBox="0 0 854 190">
   <defs>
     <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="50%" stop-color="#312E81" />
-      <stop offset="100%" stop-color="#6366F1" />
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="55%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#ED437E" />
     </linearGradient>
     <linearGradient id="wave-overlay" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#818CF8" />
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#F472B6" />
     </linearGradient>
   </defs>
 
@@ -21,13 +21,13 @@
     .subtitle {
       font-size: 18px;
       font-weight: 500;
-      fill: #E2E8F0;
+      fill: #F8FAFC;
       opacity: 0.92;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     }
   </style>
 
-  <path d="M0 0 L0 135 Q213.5 170 427 142 T854 155 L854 0 Z" fill="url(#bg-gradient)" opacity="0.96">
+  <path d="M0 0 L0 135 Q213.5 170 427 142 T854 155 L854 0 Z" fill="url(#bg-gradient)" opacity="0.95">
     <animate
       attributeName="d"
       dur="18s"
@@ -42,7 +42,7 @@
         M0 0 L0 135 Q213.5 170 427 142 T854 155 L854 0 Z" />
   </path>
 
-  <path d="M0 0 L0 148 Q213.5 182 427 152 T854 166 L854 0 Z" fill="url(#wave-overlay)" opacity="0.28">
+  <path d="M0 0 L0 148 Q213.5 182 427 152 T854 166 L854 0 Z" fill="url(#wave-overlay)" opacity="0.35">
     <animate
       attributeName="d"
       dur="18s"
