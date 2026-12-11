@@ -1,0 +1,79 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    # 每天北京时间 08:00 (UTC 00:00) 自动更新
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-cards
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate Summary Cards & Contribution Snake
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Generate light theme summary cards (default)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: '8'
+          THEME: default
+          AUTO_PUSH: false
+
+      - name: Collect light theme cards
+        run: |
+          mkdir -p dist/profile-summary-card-output
+          cp -r profile-summary-card-output/default dist/profile-summary-card-output/
+
+      - name: Generate dark theme summary cards (github_dark)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: '8'
+          THEME: github_dark
+          AUTO_PUSH: false
+
+      - name: Collect dark theme cards
+        run: |
+          cp -r profile-summary-card-output/github_dark dist/profile-summary-card-output/
+
+      - name: Generate GitHub contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push generated SVGs to output branch
+        run: |
+          cd dist
+          git init
+          git checkout -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore: update profile summary cards and contribution snake"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin output
