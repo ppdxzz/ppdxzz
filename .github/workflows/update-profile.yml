@@ -27,42 +27,42 @@ jobs:
       - name: Checkout main
         uses: actions/checkout@v4
 
-      - name: Generate light theme summary cards (default)
+      - name: Generate light theme summary cards (transparent)
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: '8'
-          THEME: default
+          THEME: transparent
           AUTO_PUSH: false
 
       - name: Collect light theme cards
         run: |
           mkdir -p dist/profile-summary-card-output
-          cp -r profile-summary-card-output/default dist/profile-summary-card-output/
+          cp -r profile-summary-card-output/transparent dist/profile-summary-card-output/
 
-      - name: Generate dark theme summary cards (github_dark)
+      - name: Generate dark theme summary cards (tokyonight)
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: '8'
-          THEME: github_dark
+          THEME: tokyonight
           AUTO_PUSH: false
 
       - name: Collect dark theme cards
         run: |
-          cp -r profile-summary-card-output/github_dark dist/profile-summary-card-output/
+          cp -r profile-summary-card-output/tokyonight dist/profile-summary-card-output/
 
       - name: Generate GitHub contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github&color_snake=#6366F1
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#818CF8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
