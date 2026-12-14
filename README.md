@@ -1,9 +1,10 @@
 <div align="center">
-  <a href="#"><img src="./assets/top.svg" alt="Hi, I'm ppdxzz" width="100%"></a>
+  <h1>Hi, I'm ppdxzz 👋</h1>
+  <p>Full-Stack Developer · Beijing, China</p>
   <p>
-    <a href="mailto:ppdxzz@outlook.com"><img src="https://img.shields.io/badge/Email-ppdxzz%40outlook.com-6366F1?style=flat" alt="Email"></a>
-    <a href="https://plugins.jetbrains.com/plugin/22092-comma"><img src="https://img.shields.io/badge/Plugin-Comma-ED437E?style=flat&logo=jetbrains&logoColor=white" alt="Comma Plugin"></a>
-    <a href="https://github.com/ppdxzz?tab=followers"><img src="https://img.shields.io/github/followers/ppdxzz?style=flat&label=Followers&color=0969DA" alt="Followers"></a>
+    <a href="mailto:ppdxzz@outlook.com"><img src="https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/email.svg" alt="Email"></a>
+    <a href="https://plugins.jetbrains.com/plugin/22092-comma"><img src="https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/plugin-comma.svg" alt="Comma Plugin"></a>
+    <a href="https://github.com/ppdxzz?tab=followers"><img src="https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/followers.svg" alt="Followers"></a>
   </p>
 </div>
 
@@ -11,18 +12,18 @@
 
 | Category | Stack |
 | --- | --- |
-| **Backend** | [![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=ffffff)](https://openjdk.org/) [![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=ffffff)](https://go.dev/) [![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=ffffff)](https://kotlinlang.org/) |
-| **Frontend** | [![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=ffffff)](https://vuejs.org/) [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=ffffff)](https://www.typescriptlang.org/) [![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000000)](https://developer.mozilla.org/docs/Web/JavaScript) [![Less](https://img.shields.io/badge/-Less-1D365D?style=flat&logo=less&logoColor=ffffff)](https://lesscss.org/) [![MiniProgram](https://img.shields.io/badge/-MiniProgram-07C160?style=flat&logo=wechat&logoColor=ffffff)](https://developers.weixin.qq.com/miniprogram/dev/) |
-| **Database** | [![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=ffffff)](https://www.mysql.com/) [![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat)](https://www.oracle.com/database/) [![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=ffffff)](https://redis.io/) [![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=ffffff)](https://www.mongodb.com/) |
-| **DevOps** | [![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=000000)](https://www.linux.org/) [![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=ffffff)](https://www.docker.com/) [![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=ffffff)](https://git-scm.com/) [![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=ffffff)](https://github.com/features/actions) |
+| **Backend** | ![Backend](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/stack-backend.svg) |
+| **Frontend** | ![Frontend](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/stack-frontend.svg) |
+| **Database** | ![Database](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/stack-database.svg) |
+| **DevOps** | ![DevOps](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/stack-devops.svg) |
 
 ## Open Source
 
 | Project | Description | Stats |
 | --- | --- | --- |
-| [**Comma**](https://github.com/ppdxzz/Comma) | IntelliJ 平台数据库插件，一键生成 SQL `IN` 语句 | [![Release](https://img.shields.io/github/v/release/ppdxzz/Comma?style=flat&label=Release&labelColor=343b41&color=ED437E)](https://github.com/ppdxzz/Comma/releases)&nbsp;[![Downloads](https://img.shields.io/jetbrains/plugin/d/22092?style=flat&label=Downloads&labelColor=343b41&color=brightgreen)](https://plugins.jetbrains.com/plugin/22092-comma) |
-| [**Apple Festivals**](https://github.com/ppdxzz/apple-supplementary-festivals) | 苹果日历中国传统与补充节日订阅源（ICS） | [![Stars](https://img.shields.io/github/stars/ppdxzz/apple-supplementary-festivals?style=flat&label=Stars&labelColor=343b41)](https://github.com/ppdxzz/apple-supplementary-festivals/stargazers)&nbsp;[![Updated](https://img.shields.io/github/last-commit/ppdxzz/apple-supplementary-festivals?style=flat&label=Updated&labelColor=343b41&color=0969DA)](https://github.com/ppdxzz/apple-supplementary-festivals/commits) |
-| [**go-holiday**](https://github.com/ppdxzz/go-holiday) | 中国法定节假日与工作日判断 Go 工具库 | [![Stars](https://img.shields.io/github/stars/ppdxzz/go-holiday?style=flat&label=Stars&labelColor=343b41)](https://github.com/ppdxzz/go-holiday/stargazers)&nbsp;[![Tag](https://img.shields.io/github/v/tag/ppdxzz/go-holiday?style=flat&label=Tag&labelColor=343b41)](https://github.com/ppdxzz/go-holiday/tags) |
+| [**Comma**](https://github.com/ppdxzz/Comma) | IntelliJ 平台数据库插件，一键生成 SQL `IN` 语句 | [![Release](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/comma-release.svg)](https://github.com/ppdxzz/Comma/releases)&nbsp;[![Downloads](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/comma-downloads.svg)](https://plugins.jetbrains.com/plugin/22092-comma) |
+| [**Apple Festivals**](https://github.com/ppdxzz/apple-supplementary-festivals) | 苹果日历中国传统与补充节日订阅源（ICS） | [![Stars](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/apple-festivals-stars.svg)](https://github.com/ppdxzz/apple-supplementary-festivals/stargazers)&nbsp;[![Updated](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/apple-festivals-updated.svg)](https://github.com/ppdxzz/apple-supplementary-festivals/commits) |
+| [**go-holiday**](https://github.com/ppdxzz/go-holiday) | 中国法定节假日与工作日判断 Go 工具库 | [![Stars](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/go-holiday-stars.svg)](https://github.com/ppdxzz/go-holiday/stargazers)&nbsp;[![Tag](https://raw.githubusercontent.com/ppdxzz/ppdxzz/output/badges/go-holiday-tag.svg)](https://github.com/ppdxzz/go-holiday/tags) |
 
 ## GitHub Overview
 

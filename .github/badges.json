@@ -1,0 +1,40 @@
+{
+  "gap": 6,
+  "badges": {
+    "email": "https://img.shields.io/badge/Email-ppdxzz%40outlook.com-6366F1?style=flat",
+    "plugin-comma": "https://img.shields.io/badge/Plugin-Comma-ED437E?style=flat&logo=jetbrains&logoColor=white",
+    "followers": "https://img.shields.io/github/followers/ppdxzz?style=flat&label=Followers&color=0969DA",
+    "comma-release": "https://img.shields.io/github/v/release/ppdxzz/Comma?style=flat&label=Release&labelColor=343b41&color=ED437E",
+    "comma-downloads": "https://img.shields.io/jetbrains/plugin/d/22092?style=flat&label=Downloads&labelColor=343b41&color=brightgreen",
+    "apple-festivals-stars": "https://img.shields.io/github/stars/ppdxzz/apple-supplementary-festivals?style=flat&label=Stars&labelColor=343b41",
+    "apple-festivals-updated": "https://img.shields.io/github/last-commit/ppdxzz/apple-supplementary-festivals?style=flat&label=Updated&labelColor=343b41&color=0969DA",
+    "go-holiday-stars": "https://img.shields.io/github/stars/ppdxzz/go-holiday?style=flat&label=Stars&labelColor=343b41",
+    "go-holiday-tag": "https://img.shields.io/github/v/tag/ppdxzz/go-holiday?style=flat&label=Tag&labelColor=343b41"
+  },
+  "stacks": {
+    "backend": [
+      { "label": "Java", "color": "007396", "logo": "openjdk", "logoColor": "ffffff" },
+      { "label": "Go", "color": "00ADD8", "logo": "go", "logoColor": "ffffff" },
+      { "label": "Kotlin", "color": "7F52FF", "logo": "kotlin", "logoColor": "ffffff" }
+    ],
+    "frontend": [
+      { "label": "Vue.js", "color": "4FC08D", "logo": "vuedotjs", "logoColor": "ffffff" },
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript", "logoColor": "ffffff" },
+      { "label": "JavaScript", "color": "F7DF1E", "logo": "javascript", "logoColor": "000000" },
+      { "label": "Less", "color": "1D365D", "logo": "less", "logoColor": "ffffff" },
+      { "label": "MiniProgram", "color": "07C160", "logo": "wechat", "logoColor": "ffffff" }
+    ],
+    "database": [
+      { "label": "MySQL", "color": "4479A1", "logo": "mysql", "logoColor": "ffffff" },
+      { "label": "Oracle", "color": "F80000" },
+      { "label": "Redis", "color": "DC382D", "logo": "redis", "logoColor": "ffffff" },
+      { "label": "MongoDB", "color": "47A248", "logo": "mongodb", "logoColor": "ffffff" }
+    ],
+    "devops": [
+      { "label": "Linux", "color": "FCC624", "logo": "linux", "logoColor": "000000" },
+      { "label": "Docker", "color": "2496ED", "logo": "docker", "logoColor": "ffffff" },
+      { "label": "Git", "color": "F05032", "logo": "git", "logoColor": "ffffff" },
+      { "label": "GitHub Actions", "color": "2088FF", "logo": "githubactions", "logoColor": "ffffff" }
+    ]
+  }
+}
