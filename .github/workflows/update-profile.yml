@@ -90,11 +90,11 @@ jobs:
 
       - name: Optimize generated SVGs with SVGO
         run: |
-          npx --yes svgo@3.3.2 --config .github/svgo.config.mjs -r -f dist -o dist
+          npx --yes svgo@3.3.2 --config .github/svgo.config.mjs -r -f dist -o dist-opt
 
       - name: Push generated SVGs to output branch
         run: |
-          cd dist
+          cd dist-opt
           git init
           git checkout -b output
           git config user.name "github-actions[bot]"
